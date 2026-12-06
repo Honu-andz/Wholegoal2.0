@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer flame -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M54,22 C54,22 74,40 74,58 C74,70 65,80 54,80 C43,80 34,70 34,58 C34,50 38,44 42,40 C42,48 46,52 50,52 C50,40 54,22 54,22 Z" />
+
+    <!-- Inner flame -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M54,50 C54,50 64,60 64,68 C64,74 59,78 54,78 C49,78 44,74 44,68 C44,60 54,50 54,50 Z" />
+</vector>
